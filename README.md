@@ -21,6 +21,7 @@ Authentication| JSON Web Tokens (JWT), bcrypt
 AI Integration| Google Gemini API
 Document Processing| PDF parsing, Retrieval-Augmented Generation (RAG)
 
+
 Project Structure
 
 ai-forum-project/
