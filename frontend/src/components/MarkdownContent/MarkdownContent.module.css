@@ -1,0 +1,43 @@
+.markdown {
+    line-height: 1.7;
+    overflow-wrap: anywhere;
+}
+
+.markdown p {
+    margin-bottom: 12px;
+}
+
+/* Code blocks */
+.markdown pre {
+    overflow-x: auto;
+    border-radius: 8px;
+    margin: 14px 0;
+}
+
+.markdown pre code {
+    font-family: "Fira Code", Consolas, monospace;
+    font-size: 14px;
+    white-space: pre;
+}
+
+/* Inline code */
+.markdown :not(pre)>code {
+    background: #eeeeee;
+    color: #c7254e;
+    padding: 2px 5px;
+    border-radius: 4px;
+    font-family: Consolas, monospace;
+}
+
+.markdown ul,
+.markdown ol {
+    padding-left: 25px;
+    margin-bottom: 12px;
+}
+
+.markdown blockquote {
+    border-left: 4px solid #ccc;
+    padding-left: 12px;
+    color: #666;
+    margin: 12px 0;
+}

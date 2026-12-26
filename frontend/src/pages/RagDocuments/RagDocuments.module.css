@@ -1,0 +1,498 @@
+.ragPage {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    color: #1e293b;
+}
+
+.ragCard,
+.ragHeroCard {
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 14px;
+    padding: 1.5rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.ragEyebrow {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    color: #ea580c;
+    margin-bottom: 0.35rem;
+}
+
+.ragPageTitle {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: #0f172a;
+    margin: 0 0 0.5rem;
+}
+
+.ragPageSubtitle {
+    margin: 0;
+    font-size: 0.92rem;
+    line-height: 1.55;
+    color: #475569;
+    max-width: 68ch;
+}
+
+.ragAlertBanner {
+    padding: 0.75rem 1rem;
+    border-radius: 10px;
+    font-size: 0.88rem;
+    font-weight: 500;
+}
+
+.ragAlertError,
+.ragInlineError {
+    background: #fee2e2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+    border-radius: 8px;
+    padding: 0.65rem 0.9rem;
+    font-size: 0.85rem;
+    margin-top: 0.75rem;
+}
+
+/* Two-column layout */
+.ragWorkspaceGrid {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 1.25rem;
+    align-items: start;
+}
+
+@media (max-width: 900px) {
+    .ragWorkspaceGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+.ragCardHeader h2 {
+    font-size: 1.05rem;
+    font-weight: 700;
+    margin: 0 0 0.25rem;
+    color: #0f172a;
+}
+
+.ragCardHeader p {
+    font-size: 0.82rem;
+    color: #64748b;
+    margin: 0 0 1rem;
+}
+
+/* Upload area */
+.ragUploadBox {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 1rem;
+}
+
+.ragUploadHint {
+    font-size: 0.8rem;
+    color: #475569;
+    margin: 0 0 0.85rem;
+    line-height: 1.4;
+}
+
+.ragHiddenInput {
+    display: none;
+}
+
+.ragUploadActions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.ragBtnSecondary {
+    background: #ffffff;
+    border: 1px solid #cbd5e1;
+    color: #1e293b;
+    font-size: 0.84rem;
+    font-weight: 600;
+    padding: 0.48rem 0.85rem;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.ragBtnSecondary:hover:not(:disabled) {
+    background: #f1f5f9;
+}
+
+.ragBtnPrimary {
+    background: #f97316;
+    border: 1px solid #f97316;
+    color: #ffffff;
+    font-size: 0.84rem;
+    font-weight: 600;
+    padding: 0.5rem 1rem;
+    border-radius: 8px;
+    cursor: pointer;
+    width: fit-content;
+}
+
+.ragBtnPrimary:hover:not(:disabled) {
+    background: #ea580c;
+}
+
+.ragBtnPrimary:disabled,
+.ragBtnSecondary:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+.ragSelectedFilePill {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 0.5rem;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 0.5rem 0.75rem;
+    font-size: 0.82rem;
+}
+
+.ragSelectedFileName {
+    font-weight: 600;
+    color: #1e293b;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ragSelectedFileSize {
+    color: #64748b;
+    white-space: nowrap;
+}
+
+.ragNoFileText {
+    font-size: 0.8rem;
+    font-style: italic;
+    color: #94a3b8;
+    margin: 0;
+}
+
+/* Library Document List */
+.ragDocListContainer {
+    margin-top: 1rem;
+}
+
+.ragMutedState {
+    font-size: 0.85rem;
+    color: #64748b;
+    line-height: 1.5;
+    margin: 0.5rem 0 0;
+}
+
+.ragDocList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.ragDocItem {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.5rem;
+    padding: 0.75rem 0.85rem;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #ffffff;
+    cursor: pointer;
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.ragDocItem:hover {
+    border-color: #cbd5e1;
+    background: #f8fafc;
+}
+
+.isActive {
+    border-color: #f97316;
+    background: #fff7ed;
+}
+
+.ragDocItemInfo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.35rem;
+    min-width: 0;
+}
+
+.ragDocTitle {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #0f172a;
+    max-width: 100%;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ragStatusBadge {
+    font-size: 0.68rem;
+    font-weight: 700;
+    padding: 0.15rem 0.45rem;
+    border-radius: 5px;
+    letter-spacing: 0.04em;
+}
+
+.ragStatusReady {
+    background: #dcfce7;
+    color: #15803d;
+}
+
+.ragStatusProcessing {
+    background: #fef3c7;
+    color: #b45309;
+}
+
+.ragStatusFailed {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.ragDeleteBtn {
+    background: transparent;
+    border: none;
+    color: #ef4444;
+    cursor: pointer;
+    padding: 0.3rem 0.4rem;
+    border-radius: 6px;
+    font-size: 0.95rem;
+}
+
+.ragDeleteBtn:hover:not(:disabled) {
+    background: #fee2e2;
+}
+
+/* Right column */
+.ragMainColumn {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+}
+
+.ragEmptyDashedBox {
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 10px;
+    padding: 2.25rem 1.5rem;
+    text-align: center;
+    font-size: 0.9rem;
+    color: #475569;
+    line-height: 1.55;
+}
+
+.ragPdfIframe {
+    width: 100%;
+    height: 480px;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    background: #f8fafc;
+}
+
+/* Forms */
+.ragToolForm {
+    display: flex;
+    flex-direction: column;
+    gap: 0.65rem;
+}
+
+.ragFieldLabel {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: #1e293b;
+}
+
+.ragTextInput,
+.ragTextareaInput {
+    width: 100%;
+    box-sizing: border-box;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 0.65rem 0.85rem;
+    font-size: 0.9rem;
+    font-family: inherit;
+    color: #0f172a;
+}
+
+.ragTextInput:focus,
+.ragTextareaInput:focus {
+    outline: none;
+    border-color: #f97316;
+    box-shadow: 0 0 0 3px rgba(249, 115, 22, 0.15);
+}
+
+/* Search results */
+.ragSearchResults {
+    margin-top: 1rem;
+}
+
+.ragExcerptList {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+}
+
+.ragExcerptItem {
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+    padding: 0.85rem 1rem;
+}
+
+.ragExcerptMeta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #475569;
+    margin-bottom: 0.4rem;
+}
+
+.ragScorePill {
+    color: #ea580c;
+}
+
+.ragExcerptText {
+    margin: 0;
+    font-size: 0.88rem;
+    line-height: 1.55;
+    color: #1e293b;
+    white-space: pre-wrap;
+}
+
+/* AI Answer Body */
+.ragAnswerBody {
+    margin-top: 1rem;
+    padding: 1rem;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-radius: 10px;
+}
+
+.ragAnswerParagraph {
+    margin: 0 0 0.75rem;
+    font-size: 0.92rem;
+    line-height: 1.6;
+    color: #0f172a;
+}
+
+.ragAnswerParagraph:last-child {
+    margin-bottom: 0;
+}
+
+.ragInlineCitation {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #ea580c;
+    background: #ffedd5;
+    padding: 0 0.35rem;
+    border-radius: 4px;
+    margin: 0 0.1rem;
+}
+
+.ragCodeBlock {
+    margin: 0.75rem 0;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid #334155;
+    background: #0f172a;
+    color: #f8fafc;
+}
+
+.ragCodeHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0.4rem 0.75rem;
+    background: #1e293b;
+    font-size: 0.75rem;
+    color: #cbd5e1;
+}
+
+.ragCopyBtn {
+    background: #334155;
+    border: none;
+    color: #f8fafc;
+    font-size: 0.75rem;
+    padding: 0.2rem 0.55rem;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.ragCopyBtn:hover {
+    background: #475569;
+}
+
+.ragCodeBlock pre {
+    margin: 0;
+    padding: 0.85rem;
+    overflow-x: auto;
+    font-size: 0.84rem;
+    line-height: 1.5;
+}
+
+.ragCitationsSection {
+    margin-top: 0.85rem;
+    padding-top: 0.75rem;
+    border-top: 1px solid #e2e8f0;
+}
+
+.ragCitationsToggle {
+    background: none;
+    border: none;
+    color: #ea580c;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 0;
+}
+
+.ragCitationsList {
+    list-style: none;
+    padding: 0;
+    margin: 0.65rem 0 0;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.ragCitationItem {
+    display: flex;
+    gap: 0.5rem;
+    font-size: 0.8rem;
+    color: #475569;
+    background: #ffffff;
+    border: 1px solid #e2e8f0;
+    border-radius: 6px;
+    padding: 0.5rem 0.65rem;
+}
+
+.ragCitationRef {
+    font-weight: 700;
+    color: #ea580c;
+}
+
+.ragCitationExcerpt {
+    margin: 0;
+}
