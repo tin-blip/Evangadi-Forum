@@ -115,7 +115,3 @@ The application follows a client-server architecture:
 - Backend: Manages authentication, API requests, document processing, and AI integration.
 - MySQL: Stores application data and document metadata.
 - Gemini API: Powers AI-assisted question answering.
-
-Contributors
-
-Developed collaboratively as part of the Evangadi AI Powered Full-Stack Development Program.
