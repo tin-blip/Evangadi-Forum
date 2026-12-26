@@ -24,6 +24,8 @@ Document Processing| PDF parsing, Retrieval-Augmented Generation (RAG)
 
 Project Structure
 
+```
+
 ai-forum-project/
 │
 ├── backend/
@@ -48,7 +50,8 @@ ai-forum-project/
 │   └── .gitignore
 │
 ├── .gitignore
-└── [README.md](https://readme.md/)
+└── README.md
+```
 
 Getting Started
 
